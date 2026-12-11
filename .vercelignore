@@ -1,0 +1,8 @@
+# Development-only and local configuration files
+.vercel
+node_modules
+*.log
+config.local.json
+.env
+.env.*
+tests
