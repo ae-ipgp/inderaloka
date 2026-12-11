@@ -1,0 +1,1821 @@
+{
+  "product": "Inderaloka Character Registry",
+  "version": "4.5.2",
+  "exportedAt": "2026-12-10T14:56:53.181Z",
+  "characters": [
+    {
+      "id": "royal_sultan",
+      "name": "Sultan Ahmad Firdaus Shah ibni Almarhum Sultan Mahmud Shah",
+      "gender": "Lelaki",
+      "style": "Kebawah Duli Yang Maha Mulia Seri Paduka Baginda",
+      "title": "Sultan dan Yang di-Pertuan Inderaloka",
+      "dob": "1971-04-18",
+      "birthplace": "Bandar Astaputra, Inderaloka",
+      "biography": "Baginda menaiki takhta selepas kemangkatan ayahanda. Pemerintahan Baginda menekankan keluhuran Perlembagaan, kemakmuran rakyat dan pemeliharaan adat negeri.",
+      "education": "Ijazah Sarjana Muda Hubungan Antarabangsa; latihan kenegaraan dan ketatanegaraan.",
+      "career": "Pernah berkhidmat dalam beberapa urusan istana, diplomasi dan hal ehwal adat sebelum dimasyhurkan sebagai Sultan.",
+      "honours": [
+        "Darjah Kerabat Inderaloka (D.K.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.K.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [
+        {
+          "relation": "Pasangan",
+          "personId": "royal_permaisuri"
+        },
+        {
+          "relation": "Anak",
+          "personId": "royal_heir"
+        },
+        {
+          "relation": "Anak",
+          "personId": "royal_puteri"
+        },
+        {
+          "relation": "Anak",
+          "personId": "royal_prince"
+        }
+      ],
+      "positions": [
+        {
+          "title": "Ketua Negara",
+          "institution": "Institusi Diraja",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "royal_permaisuri",
+      "name": "Tengku Permaisuri Nur Aisyah binti Tengku Ismail",
+      "gender": "Perempuan",
+      "style": "Kebawah Duli Yang Maha Mulia",
+      "title": "Duli Yang Maha Mulia Tengku Permaisuri Inderaloka",
+      "dob": "1975-09-02",
+      "birthplace": "Kota Permai, Inderaloka",
+      "biography": "Permaisuri yang menaungi program kebajikan keluarga, pendidikan awal dan pemeliharaan warisan tekstil negeri.",
+      "education": "Ijazah Sarjana Muda Sains Sosial; pengajian warisan dan kebajikan masyarakat.",
+      "career": " penaung beberapa yayasan kebajikan serta program pemerkasaan wanita dan kanak-kanak.",
+      "honours": [
+        "Darjah Kerabat Inderaloka (D.K.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.K.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [
+        {
+          "relation": "Pasangan",
+          "personId": "royal_sultan"
+        },
+        {
+          "relation": "Anak",
+          "personId": "royal_heir"
+        },
+        {
+          "relation": "Anak",
+          "personId": "royal_puteri"
+        },
+        {
+          "relation": "Anak",
+          "personId": "royal_prince"
+        }
+      ],
+      "positions": [
+        {
+          "title": "Duli Yang Maha Mulia Tengku Permaisuri Inderaloka",
+          "institution": "Keluarga Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "royal_heir",
+      "name": "Tengku Mahkota Iskandar Zainal Abidin ibni Sultan Ahmad Firdaus Shah",
+      "gender": "Lelaki",
+      "style": "Duli Yang Teramat Mulia",
+      "title": "Tengku Mahkota Inderaloka",
+      "dob": "2000-02-11",
+      "birthplace": "Bandar Astaputra, Inderaloka",
+      "biography": "Pewaris utama takhta dan ahli Majlis Pemangku Diraja. Diberi pendedahan dalam pentadbiran awam, pertahanan dan diplomasi.",
+      "education": "Pengajian dasar awam dan hubungan antarabangsa.",
+      "career": "Menjalankan tugas rasmi diraja, lawatan daerah dan program pembangunan belia.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [
+        {
+          "relation": "Ayahanda",
+          "personId": "royal_sultan"
+        },
+        {
+          "relation": "Bonda",
+          "personId": "royal_permaisuri"
+        },
+        {
+          "relation": "Adinda",
+          "personId": "royal_puteri"
+        },
+        {
+          "relation": "Adinda",
+          "personId": "royal_prince"
+        }
+      ],
+      "positions": [
+        {
+          "title": "Tengku Mahkota Inderaloka",
+          "institution": "Keluarga Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah. Nama patronimik dipautkan secara automatik kepada profil Sultan.",
+      "givenName": "Tengku Mahkota Iskandar Zainal Abidin",
+      "autoPatronymic": true,
+      "patronymicFromId": "royal_sultan",
+      "patronymicConnector": "ibni"
+    },
+    {
+      "id": "royal_puteri",
+      "name": "Tengku Puteri Safiyyah Mahirah binti Sultan Ahmad Firdaus Shah",
+      "gender": "Perempuan",
+      "style": "Yang Amat Mulia",
+      "title": "Tengku Puteri Inderaloka",
+      "dob": "2003-06-27",
+      "birthplace": "Bandar Astaputra, Inderaloka",
+      "biography": "Ahli keluarga diraja yang memberi tumpuan kepada seni persembahan, pendidikan dan pemuliharaan warisan.",
+      "education": "Pengajian seni dan pengurusan kebudayaan.",
+      "career": "Penaung muda institusi seni dan program pendidikan budaya.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [
+        {
+          "relation": "Ayahanda",
+          "personId": "royal_sultan"
+        },
+        {
+          "relation": "Bonda",
+          "personId": "royal_permaisuri"
+        }
+      ],
+      "positions": [
+        {
+          "title": "Tengku Puteri Inderaloka",
+          "institution": "Keluarga Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "royal_prince",
+      "name": "Tengku Amir Muhaimin ibni Sultan Ahmad Firdaus Shah",
+      "gender": "Lelaki",
+      "style": "Yang Amat Mulia",
+      "title": "Tengku Arif Inderaloka",
+      "dob": "2006-11-13",
+      "birthplace": "Bandar Astaputra, Inderaloka",
+      "biography": "Putera diraja yang terlibat dalam program sukan, belia dan pembangunan komuniti.",
+      "education": "Pengajian pengurusan dan sains sukan.",
+      "career": "Tugas rasmi diraja dan program belia.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [
+        {
+          "relation": "Ayahanda",
+          "personId": "royal_sultan"
+        },
+        {
+          "relation": "Bonda",
+          "personId": "royal_permaisuri"
+        }
+      ],
+      "positions": [
+        {
+          "title": "Tengku Arif Inderaloka",
+          "institution": "Keluarga Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "royal_bendahara",
+      "name": "Tengku Zulkarnain ibni Almarhum Tengku Abdul Rahman",
+      "gender": "Lelaki",
+      "style": "Yang Amat Mulia",
+      "title": "Raja Bendahara Inderaloka",
+      "dob": "1964-01-09",
+      "birthplace": "Temakah, Inderaloka",
+      "biography": "Kerabat kanan yang mengetuai urusan adat tertentu dan menjadi ahli kanan Majlis Diraja.",
+      "education": "Pengajian sejarah dan adat Melayu.",
+      "career": "Pernah memegang beberapa jawatan kanan dalam istana.",
+      "honours": [
+        "Darjah Kerabat Inderaloka (D.K.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.K.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Raja Bendahara Inderaloka",
+          "institution": "Keluarga Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "court_bendahara",
+      "name": "Dato’ Seri Paduka Haji Abdul Rahman bin Ismail",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Bendahara Diraja",
+      "dob": "1960-03-14",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Penasihat kanan istana dalam hal adat, pelantikan dan penyelarasan urusan diraja.",
+      "education": "Pentadbiran awam dan pengajian adat.",
+      "career": "Bekas pegawai kanan kerajaan negeri.",
+      "honours": [
+        "Darjah Mahkota Inderaloka (D.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Bendahara Diraja",
+          "institution": "Istana dan Mahkamah Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "court_temenggong",
+      "name": "Dato’ Paduka Mahmud bin Yaakob",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Temenggong Diraja",
+      "dob": "1963-08-22",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Bertanggungjawab menyelaras keselamatan istana dan protokol keselamatan diraja.",
+      "education": "Pengurusan keselamatan dan pentadbiran.",
+      "career": "Bekas pegawai kanan keselamatan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Temenggong Diraja",
+          "institution": "Istana dan Mahkamah Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "court_laksamana",
+      "name": "Laksamana (B) Dato’ Seri Azlan bin Harun",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Laksamana Diraja",
+      "dob": "1962-05-30",
+      "birthplace": "Seri Santubong, Inderaloka",
+      "biography": "Penasihat istana dalam hal kelautan, keselamatan perairan dan tradisi maritim.",
+      "education": "Akademi angkatan laut dan pengajian strategik.",
+      "career": "Bekas panglima kanan angkatan laut.",
+      "honours": [
+        "Darjah Kesatria Samudera (D.K.S.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.K.S."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Laksamana Diraja",
+          "institution": "Istana dan Mahkamah Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "court_syahbandar",
+      "name": "Dato’ Haji Khairul Nizam bin Salleh",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Syahbandar Diraja",
+      "dob": "1968-12-02",
+      "birthplace": "Ujong Meranti, Inderaloka",
+      "biography": "Mengurus hubungan adat istana dengan pelabuhan, perdagangan dan warisan maritim.",
+      "education": "Ekonomi maritim dan pengurusan pelabuhan.",
+      "career": "Bekas pengurus pelabuhan dan pegawai perdagangan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Syahbandar Diraja",
+          "institution": "Istana dan Mahkamah Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "court_mufti",
+      "name": "Sahibus Samahah Dato’ Dr. Haji Muhammad Razi bin Abdullah",
+      "gender": "Lelaki",
+      "style": "Sahibus Samahah",
+      "title": "Mufti Negeri Inderaloka",
+      "dob": "1967-10-19",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Penasihat agama negeri dan ahli yang dilantik mengikut peruntukan undang-undang negeri.",
+      "education": "Pengajian Syariah, usul fiqh dan perundangan Islam.",
+      "career": "Akademik dan pentadbir hal ehwal agama.",
+      "honours": [
+        "Darjah Kebesaran Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Mufti Negeri Inderaloka",
+          "institution": "Istana dan Mahkamah Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "court_keeper",
+      "name": "Dato’ Paduka Seri Mohd Faizal bin Mohd Noor",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Datuk Pengelola Bijaya Diraja",
+      "dob": "1970-07-07",
+      "birthplace": "Bandar Astaputra, Inderaloka",
+      "biography": "Ketua pentadbiran dalaman Istana Negara dan penyelaras jadual rasmi Baginda.",
+      "education": "Pengurusan pejabat dan protokol diplomatik.",
+      "career": "Pegawai kanan istana.",
+      "honours": [
+        "Darjah Mahkota Inderaloka (D.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Datuk Pengelola Bijaya Diraja",
+          "institution": "Istana dan Mahkamah Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "court_protocol",
+      "name": "Datin Paduka Noraini binti Hamzah",
+      "gender": "Perempuan",
+      "style": "Yang Berbahagia",
+      "title": "Ketua Protokol Istana",
+      "dob": "1972-02-16",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Mengetuai urusan protokol, istiadat kebesaran dan lawatan rasmi.",
+      "education": "Pengurusan acara rasmi dan hubungan antarabangsa.",
+      "career": "Pegawai protokol kanan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ketua Protokol Istana",
+          "institution": "Istana dan Mahkamah Diraja",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "pm",
+      "name": "Dato’ Seri Amirul Hakim bin Mahmud",
+      "gender": "Lelaki",
+      "style": "Yang Amat Berhormat",
+      "title": "Perdana Menteri Inderaloka",
+      "dob": "1970-11-21",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Ketua Kerajaan yang mengetuai Jemaah Menteri dan menyelaras pelaksanaan dasar negara.",
+      "education": "Ijazah Sarjana Muda Ekonomi; Sarjana Pentadbiran Awam.",
+      "career": "Bekas ahli Dewan Rakyat, Menteri Kewangan dan Timbalan Perdana Menteri.",
+      "honours": [
+        "Darjah Mahkota Inderaloka (D.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Perdana Menteri",
+          "institution": "Pejabat Perdana Menteri",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "dpm",
+      "name": "Datuk Seri Farhan Azmi bin Rahmat",
+      "gender": "Lelaki",
+      "style": "Yang Amat Berhormat",
+      "title": "Timbalan Perdana Menteri",
+      "dob": "1974-03-08",
+      "birthplace": "Temakah, Inderaloka",
+      "biography": "Membantu Perdana Menteri menyelaras agenda kerajaan dan reformasi pentadbiran.",
+      "education": "Undang-undang dan dasar awam.",
+      "career": "Bekas Menteri Perdagangan dan Ahli Dewan Rakyat.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Timbalan Perdana Menteri",
+          "institution": "Pejabat Perdana Menteri",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "chief_secretary",
+      "name": "Tan Sri Dato’ Haji Iskandar bin Othman",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Ketua Setiausaha Negara",
+      "dob": "1965-06-10",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Ketua perkhidmatan awam dan penyelaras pelaksanaan keputusan Jemaah Menteri.",
+      "education": "Pentadbiran awam dan pengurusan organisasi.",
+      "career": "Pegawai tadbir kanan dengan pengalaman dalam pelbagai kementerian.",
+      "honours": [
+        "Darjah Seri Mahkota Inderaloka (S.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "S.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ketua Setiausaha Negara",
+          "institution": "Perkhidmatan Awam",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_finance",
+      "name": "Dato’ Seri Mariam binti Yusof",
+      "gender": "Perempuan",
+      "style": "Yang Berhormat",
+      "title": "Menteri Kewangan",
+      "dob": "1975-01-25",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Bertanggungjawab terhadap belanjawan, hasil, perbendaharaan dan dasar fiskal.",
+      "education": "Perakaunan dan ekonomi awam.",
+      "career": "Bekas Ketua Pengarah Perbendaharaan dan Ahli Dewan Rakyat.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Kewangan — Menteri",
+          "institution": "Kementerian Kewangan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_home",
+      "name": "Dato’ Seri Khairuddin bin Osman",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Dalam Negeri",
+      "dob": "1969-04-12",
+      "birthplace": "Ujong Meranti, Inderaloka",
+      "biography": "Mengurus keselamatan dalam negeri, imigresen, pendaftaran dan kesiapsiagaan awam.",
+      "education": "Sains politik dan pengurusan keselamatan.",
+      "career": "Bekas pegawai kanan keselamatan dan Ahli Dewan Rakyat.",
+      "honours": [
+        "Darjah Mahkota Inderaloka (D.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Dalam Negeri — Menteri",
+          "institution": "Kementerian Dalam Negeri",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_foreign",
+      "name": "Dato’ Seri Laila binti Abdul Jalil",
+      "gender": "Perempuan",
+      "style": "Yang Berhormat",
+      "title": "Menteri Luar Negeri",
+      "dob": "1977-12-05",
+      "birthplace": "Seri Santubong, Inderaloka",
+      "biography": "Mengetuai hubungan diplomatik, perjanjian antarabangsa dan perwakilan luar negara.",
+      "education": "Hubungan antarabangsa dan diplomasi.",
+      "career": "Bekas duta dan ketua perunding perdagangan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Luar Negeri — Menteri",
+          "institution": "Kementerian Luar Negeri",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_defence",
+      "name": "Dato’ Seri Jeneral (B) Rahim bin Kadir",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Pertahanan",
+      "dob": "1966-09-17",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Bertanggungjawab terhadap dasar pertahanan, angkatan keselamatan dan kesiapsiagaan strategik.",
+      "education": "Pengajian pertahanan dan strategi.",
+      "career": "Bekas Panglima Angkatan Inderaloka.",
+      "honours": [
+        "Darjah Kesatria Samudera (D.K.S.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.K.S."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Pertahanan — Menteri",
+          "institution": "Kementerian Pertahanan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_education",
+      "name": "Dato’ Dr. Siti Hajar binti Musa",
+      "gender": "Perempuan",
+      "style": "Yang Berhormat",
+      "title": "Menteri Pendidikan",
+      "dob": "1978-07-29",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Mengetuai dasar pendidikan, latihan guru, institusi pengajian tinggi dan pembangunan bakat.",
+      "education": "Pendidikan dan kepimpinan institusi.",
+      "career": "Bekas rektor universiti dan penggubal dasar pendidikan.",
+      "honours": [
+        "Darjah Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Pendidikan — Menteri",
+          "institution": "Kementerian Pendidikan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_health",
+      "name": "Dato’ Dr. Azhar bin Salleh",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Kesihatan",
+      "dob": "1973-02-03",
+      "birthplace": "Temakah, Inderaloka",
+      "biography": "Mengurus sistem kesihatan awam, hospital, kesihatan komuniti dan kesiapsiagaan kesihatan.",
+      "education": "Perubatan dan kesihatan awam.",
+      "career": "Pakar kesihatan awam dan bekas pengarah hospital negeri.",
+      "honours": [
+        "Darjah Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Kesihatan — Menteri",
+          "institution": "Kementerian Kesihatan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_economy",
+      "name": "Dato’ Seri Nabil bin Hamdan",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Ekonomi dan Perancangan",
+      "dob": "1976-05-15",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Menyelaras perancangan pembangunan, statistik, pelaburan dan daya saing negara.",
+      "education": "Ekonomi pembangunan dan perancangan bandar.",
+      "career": "Bekas pegawai perancang ekonomi dan ahli parlimen.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Ekonomi dan Perancangan — Menteri",
+          "institution": "Kementerian Ekonomi dan Perancangan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_infra",
+      "name": "Dato’ Seri Hafizah binti Karim",
+      "gender": "Perempuan",
+      "style": "Yang Berhormat",
+      "title": "Menteri Infrastruktur dan Pengangkutan",
+      "dob": "1979-10-11",
+      "birthplace": "Ujong Meranti, Inderaloka",
+      "biography": "Bertanggungjawab terhadap jalan raya, pengangkutan awam, pelabuhan dan kemudahan asas.",
+      "education": "Kejuruteraan awam dan pengurusan projek.",
+      "career": "Bekas jurutera kanan dan pengarah pembangunan infrastruktur.",
+      "honours": [
+        "Darjah Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Infrastruktur dan Pengangkutan — Menteri",
+          "institution": "Kementerian Infrastruktur dan Pengangkutan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_energy",
+      "name": "Dato’ Seri Azlan bin Mokhtar",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Tenaga dan Alam Sekitar",
+      "dob": "1972-08-09",
+      "birthplace": "Seri Santubong, Inderaloka",
+      "biography": "Mengurus tenaga, sumber asli, pemuliharaan alam sekitar dan perubahan iklim.",
+      "education": "Kejuruteraan tenaga dan sains alam sekitar.",
+      "career": "Bekas pengarah utiliti dan penasihat kelestarian.",
+      "honours": [
+        "Darjah Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Tenaga dan Alam Sekitar — Menteri",
+          "institution": "Kementerian Tenaga dan Alam Sekitar",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_culture",
+      "name": "Dato’ Seri Melati binti Abdullah",
+      "gender": "Perempuan",
+      "style": "Yang Berhormat",
+      "title": "Menteri Kebudayaan, Warisan dan Pelancongan",
+      "dob": "1977-03-19",
+      "birthplace": "Bandar Astaputra, Inderaloka",
+      "biography": "Memelihara warisan, adat istiadat, seni, pelancongan dan identiti kebangsaan.",
+      "education": "Sejarah, antropologi dan pengurusan warisan.",
+      "career": "Bekas kurator muzium dan pengarah pelancongan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Kebudayaan, Warisan dan Pelancongan — Menteri",
+          "institution": "Kementerian Kebudayaan, Warisan dan Pelancongan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_agri",
+      "name": "Dato’ Haji Zulkifli bin Daud",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Pertanian dan Perikanan",
+      "dob": "1971-01-30",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Mengetuai dasar makanan, pertanian, perikanan dan pembangunan luar bandar.",
+      "education": "Agronomi dan ekonomi pertanian.",
+      "career": "Bekas pegawai pertanian dan pemimpin koperasi nelayan.",
+      "honours": [
+        "Darjah Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Pertanian dan Perikanan — Menteri",
+          "institution": "Kementerian Pertanian dan Perikanan",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_religion",
+      "name": "Dato’ Haji Khairul Anwar bin Ahmad",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Agama dan Hal Ehwal Adat",
+      "dob": "1967-10-19",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Menyelaras pentadbiran agama, institusi adat dan hubungan masyarakat berbilang komuniti.",
+      "education": "Syariah, fiqh dan pentadbiran agama.",
+      "career": "Bekas pengarah jabatan hal ehwal Islam negeri.",
+      "honours": [
+        "Darjah Kebesaran Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Agama dan Hal Ehwal Adat — Menteri",
+          "institution": "Kementerian Agama dan Hal Ehwal Adat",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "m_trade",
+      "name": "Dato’ Seri Daniel bin Hamzah",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Menteri Perdagangan, Industri dan Digital",
+      "dob": "1980-06-23",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Bertanggungjawab terhadap perdagangan, perusahaan, ekonomi digital dan pembangunan industri.",
+      "education": "Pengurusan perniagaan dan teknologi digital.",
+      "career": "Bekas usahawan teknologi dan ahli dewan.",
+      "honours": [
+        "Darjah Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Kementerian Perdagangan, Industri dan Digital — Menteri",
+          "institution": "Kementerian Perdagangan, Industri dan Digital",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "speaker_rakyat",
+      "name": "Dato’ Paduka Ahmad Syukri bin Latif",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Yang Dipertua Dewan Rakyat",
+      "dob": "1962-04-04",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Memimpin persidangan Dewan Rakyat dan memastikan tertib perbahasan.",
+      "education": "Undang-undang dan tatacara parlimen.",
+      "career": "Bekas ahli dewan kanan dan pengerusi jawatankuasa.",
+      "honours": [
+        "Darjah Mahkota Inderaloka (D.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Yang Dipertua Dewan Rakyat",
+          "institution": "Parlimen",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "speaker_negara",
+      "name": "Tan Sri Datin Paduka Rohani binti Idris",
+      "gender": "Perempuan",
+      "style": "Yang Berbahagia",
+      "title": "Yang Dipertua Dewan Negara",
+      "dob": "1961-11-08",
+      "birthplace": "Temakah, Inderaloka",
+      "biography": "Memimpin urusan Dewan Negara dan menyelaras proses semakan rang undang-undang.",
+      "education": "Undang-undang perlembagaan.",
+      "career": "Bekas hakim dan ahli dewan lantikan.",
+      "honours": [
+        "Darjah Seri Mahkota Inderaloka (S.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "S.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Yang Dipertua Dewan Negara",
+          "institution": "Parlimen",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "opposition_leader",
+      "name": "Dato’ Seri Fadhli bin Yacob",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Ketua Pembangkang",
+      "dob": "1975-12-17",
+      "birthplace": "Ujong Meranti, Inderaloka",
+      "biography": "Mengetuai blok pembangkang dan menyelaras semak imbang terhadap kerajaan.",
+      "education": "Undang-undang dan dasar ekonomi.",
+      "career": "Ahli Dewan Rakyat dan bekas pengerusi jawatankuasa akaun awam.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ketua Pembangkang",
+          "institution": "Parlimen",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "chief_whip",
+      "name": "Dato’ Amirul Nordin bin Salleh",
+      "gender": "Lelaki",
+      "style": "Yang Berhormat",
+      "title": "Ketua Whip Kerajaan",
+      "dob": "1979-08-28",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Menyelaras kehadiran dan pendirian ahli kerajaan dalam pengundian parlimen.",
+      "education": "Sains politik.",
+      "career": "Ahli Dewan Rakyat dan penyelaras parti.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ketua Whip Kerajaan",
+          "institution": "Perkhidmatan Negara",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "chief_justice",
+      "name": "Tun Dato’ Seri Abdul Malik bin Hassan",
+      "gender": "Lelaki",
+      "style": "Yang Amat Arif",
+      "title": "Ketua Hakim Negara",
+      "dob": "1959-02-14",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Ketua badan kehakiman dan pemegang amanah pentadbiran keadilan.",
+      "education": "Ijazah Sarjana Muda Undang-undang; Sarjana Undang-undang Perlembagaan.",
+      "career": "Hakim Mahkamah Tinggi dan Mahkamah Rayuan sebelum pelantikan tertinggi.",
+      "honours": [
+        "Darjah Seri Mahkota Inderaloka (S.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "S.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ketua Hakim Negara",
+          "institution": "Badan Kehakiman",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "appeal_president",
+      "name": "Dato’ Seri Suraya binti Kamaruddin",
+      "gender": "Perempuan",
+      "style": "Yang Amat Arif",
+      "title": "Presiden Mahkamah Rayuan",
+      "dob": "1964-09-06",
+      "birthplace": "Seri Santubong, Inderaloka",
+      "biography": "Mengetuai Mahkamah Rayuan dan mengawasi pengurusan kes rayuan.",
+      "education": "Undang-undang dan kehakiman.",
+      "career": "Hakim kanan dalam bidang sivil dan perlembagaan.",
+      "honours": [
+        "Darjah Seri Mahkota Inderaloka (S.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "S.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Presiden Mahkamah Rayuan",
+          "institution": "Badan Kehakiman",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "high_court_chief",
+      "name": "Dato’ Seri Kamaluddin bin Rahim",
+      "gender": "Lelaki",
+      "style": "Yang Amat Arif",
+      "title": "Hakim Besar Mahkamah Tinggi",
+      "dob": "1966-01-27",
+      "birthplace": "Temakah, Inderaloka",
+      "biography": "Menyelaras pentadbiran Mahkamah Tinggi di seluruh negeri.",
+      "education": "Undang-undang sivil dan komersial.",
+      "career": "Hakim kanan dan bekas penasihat undang-undang kerajaan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Hakim Besar Mahkamah Tinggi",
+          "institution": "Badan Kehakiman",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "syariah_chief",
+      "name": "Dato’ Haji Ahmad Fikri bin Omar",
+      "gender": "Lelaki",
+      "style": "Yang Amat Arif",
+      "title": "Ketua Hakim Syarie",
+      "dob": "1965-07-01",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Mengetuai pentadbiran kehakiman Syariah mengikut bidang kuasa yang ditetapkan undang-undang.",
+      "education": "Syariah dan kehakiman Islam.",
+      "career": "Hakim kanan Mahkamah Syariah.",
+      "honours": [
+        "Darjah Kebesaran Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ketua Hakim Syarie",
+          "institution": "Badan Kehakiman",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "attorney_general",
+      "name": "Tan Sri Dato’ Seri Azmi bin Ismail",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Peguam Negara Inderaloka",
+      "dob": "1963-05-09",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Penasihat undang-undang utama kerajaan dan penyelaras pendakwaan awam.",
+      "education": "Undang-undang awam dan perlembagaan.",
+      "career": "Bekas ketua pendakwa raya dan peguam kanan kerajaan.",
+      "honours": [
+        "Darjah Seri Mahkota Inderaloka (S.M.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "S.M.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Peguam Negara",
+          "institution": "Jabatan Peguam Negara",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "police_chief",
+      "name": "Dato’ Seri Komisioner Polis Hafiz bin Yusof",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Ketua Polis Inderaloka",
+      "dob": "1968-03-21",
+      "birthplace": "Ujong Meranti, Inderaloka",
+      "biography": "Mengetuai pasukan polis dan penyelarasan keselamatan awam.",
+      "education": "Pengurusan keselamatan dan undang-undang jenayah.",
+      "career": "Pegawai polis kanan dengan pengalaman operasi dan penyiasatan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ketua Polis",
+          "institution": "Keselamatan Negara",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "defence_chief",
+      "name": "Jeneral Dato’ Seri Faizal bin Bahari",
+      "gender": "Lelaki",
+      "style": "Yang Berbahagia",
+      "title": "Panglima Angkatan Inderaloka",
+      "dob": "1967-12-12",
+      "birthplace": "Seri Santubong, Inderaloka",
+      "biography": "Ketua profesional angkatan pertahanan dan penasihat ketenteraan negara.",
+      "education": "Akademi pertahanan dan pengajian strategik.",
+      "career": "Pegawai kanan angkatan darat, laut dan udara.",
+      "honours": [
+        "Darjah Kesatria Samudera (D.K.S.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.K.S."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Panglima Angkatan",
+          "institution": "Pertahanan",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "election_chair",
+      "name": "Dato’ Paduka Mariam binti Abdul Rahman",
+      "gender": "Perempuan",
+      "style": "Yang Berbahagia",
+      "title": "Pengerusi Suruhanjaya Pilihan Raya",
+      "dob": "1969-10-20",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Mengetuai badan pilihan raya dan menjaga kebebasan pentadbiran pilihan raya.",
+      "education": "Undang-undang dan pentadbiran pilihan raya.",
+      "career": "Bekas pegawai kehakiman dan pentadbir awam.",
+      "honours": [
+        "Darjah Bakti Negeri (D.B.N.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.B.N."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Pengerusi Suruhanjaya Pilihan Raya",
+          "institution": "Suruhanjaya Pilihan Raya",
+          "startDate": "2026-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "amb_malaysia",
+      "name": "Dato’ Paduka Syed Imran bin Syed Omar",
+      "gender": "Lelaki",
+      "style": "Tuan Yang Terutama",
+      "title": "Pesuruhjaya Tinggi Inderaloka ke Malaysia",
+      "dob": "1971-03-02",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Mewakili Inderaloka di Malaysia dan menyelaras hubungan dua hala.",
+      "education": "Diplomasi dan hubungan antarabangsa.",
+      "career": "Pegawai diplomatik kanan.",
+      "honours": [
+        "Darjah Setia Inderaloka (D.S.I.)"
+      ],
+      "status": "provisional",
+      "postNominals": [
+        "D.S.I."
+      ],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Pesuruhjaya Tinggi Inderaloka ke Malaysia",
+          "institution": "Perkhidmatan Diplomatik",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "amb_singapore",
+      "name": "Datin Paduka Nor Syafiqah binti Rahman",
+      "gender": "Perempuan",
+      "style": "Tuan Yang Terutama",
+      "title": "Pesuruhjaya Tinggi Inderaloka ke Singapura",
+      "dob": "1976-08-13",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Mengurus hubungan perdagangan, maritim dan pendidikan dengan Singapura.",
+      "education": "Ekonomi antarabangsa dan diplomasi.",
+      "career": "Pegawai diplomatik dan perunding perdagangan.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Pesuruhjaya Tinggi Inderaloka ke Singapura",
+          "institution": "Perkhidmatan Diplomatik",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "amb_brunei",
+      "name": "Dato’ Haji Muhammad Asri bin Ismail",
+      "gender": "Lelaki",
+      "style": "Tuan Yang Terutama",
+      "title": "Pesuruhjaya Tinggi Inderaloka ke Brunei Darussalam",
+      "dob": "1972-01-05",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Menyelaras hubungan serumpun, adat dan kerjasama serantau.",
+      "education": "Pengajian Melayu dan diplomasi.",
+      "career": "Pegawai kanan Kementerian Luar Negeri.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Pesuruhjaya Tinggi Inderaloka ke Brunei Darussalam",
+          "institution": "Perkhidmatan Diplomatik",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "amb_indonesia",
+      "name": "Dato’ Seri Rafiq bin Hamzah",
+      "gender": "Lelaki",
+      "style": "Tuan Yang Terutama",
+      "title": "Duta Besar Inderaloka ke Indonesia",
+      "dob": "1973-09-24",
+      "birthplace": "Ujong Meranti, Inderaloka",
+      "biography": "Mengurus kerjasama ekonomi, kebudayaan dan maritim dengan Indonesia.",
+      "education": "Hubungan antarabangsa.",
+      "career": "Pegawai diplomatik kanan.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Duta Besar Inderaloka ke Indonesia",
+          "institution": "Perkhidmatan Diplomatik",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "amb_japan",
+      "name": "Datin Paduka Amina binti Zainal",
+      "gender": "Perempuan",
+      "style": "Tuan Yang Terutama",
+      "title": "Duta Besar Inderaloka ke Jepun",
+      "dob": "1978-04-17",
+      "birthplace": "Temakah, Inderaloka",
+      "biography": "Mewakili Inderaloka dalam kerjasama teknologi, perdagangan dan pendidikan.",
+      "education": "Kajian Asia Timur dan dasar teknologi.",
+      "career": "Pegawai diplomatik serta bekas konsul perdagangan.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Duta Besar Inderaloka ke Jepun",
+          "institution": "Perkhidmatan Diplomatik",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "amb_uk",
+      "name": "Dato’ Seri Naufal bin Iskandar",
+      "gender": "Lelaki",
+      "style": "Tuan Yang Terutama",
+      "title": "Pesuruhjaya Tinggi Inderaloka ke United Kingdom",
+      "dob": "1970-06-30",
+      "birthplace": "Bandar Astaputra, Inderaloka",
+      "biography": "Mengurus hubungan pendidikan tinggi, undang-undang dan perdagangan.",
+      "education": "Undang-undang antarabangsa.",
+      "career": "Pegawai diplomatik kanan.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Pesuruhjaya Tinggi Inderaloka ke United Kingdom",
+          "institution": "Perkhidmatan Diplomatik",
+          "startDate": "2027-01-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "do_bagan",
+      "name": "Tuan Haji Azri bin Mat",
+      "gender": "Lelaki",
+      "style": "Yang Berusaha",
+      "title": "Pegawai Daerah Bagan Suri",
+      "dob": "1979-02-10",
+      "birthplace": "Bagan Suri, Inderaloka",
+      "biography": "Menyelaras pentadbiran daerah, pembangunan bandar dan perkhidmatan rakyat.",
+      "education": "Pentadbiran awam.",
+      "career": "Pegawai tadbir negeri.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Bagan Suri — Pegawai Daerah",
+          "institution": "Pentadbiran Daerah",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "do_rimba",
+      "name": "Puan Faridah binti Sulaiman",
+      "gender": "Perempuan",
+      "style": "Yang Berusaha",
+      "title": "Pegawai Daerah Rimbawan",
+      "dob": "1980-07-16",
+      "birthplace": "Rimbawan, Inderaloka",
+      "biography": "Mengurus pembangunan luar bandar, perhutanan komuniti dan perkhidmatan daerah.",
+      "education": "Perancangan wilayah.",
+      "career": "Pegawai tadbir negeri.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Rimbawan — Pegawai Daerah",
+          "institution": "Pentadbiran Daerah",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "do_santubong",
+      "name": "Tuan Haji Zainal bin Karim",
+      "gender": "Lelaki",
+      "style": "Yang Berusaha",
+      "title": "Pegawai Daerah Seri Santubong",
+      "dob": "1977-12-09",
+      "birthplace": "Seri Santubong, Inderaloka",
+      "biography": "Menyelaras kemudahan pesisir, pelancongan dan komuniti kepulauan.",
+      "education": "Pengurusan pembangunan wilayah.",
+      "career": "Pegawai tadbir negeri.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Seri Santubong — Pegawai Daerah",
+          "institution": "Pentadbiran Daerah",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "do_meranti",
+      "name": "Puan Norazlina binti Daud",
+      "gender": "Perempuan",
+      "style": "Yang Berusaha",
+      "title": "Pegawai Daerah Ujong Meranti",
+      "dob": "1982-03-28",
+      "birthplace": "Ujong Meranti, Inderaloka",
+      "biography": "Menyelaras pembangunan pertanian, pekan dan perkhidmatan tempatan.",
+      "education": "Ekonomi pembangunan.",
+      "career": "Pegawai tadbir negeri.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Ujong Meranti — Pegawai Daerah",
+          "institution": "Pentadbiran Daerah",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "do_temakah",
+      "name": "Tuan Haji Shahrul bin Nordin",
+      "gender": "Lelaki",
+      "style": "Yang Berusaha",
+      "title": "Pegawai Daerah Temakah",
+      "dob": "1978-09-04",
+      "birthplace": "Temakah, Inderaloka",
+      "biography": "Mengurus pembangunan daerah utara-barat dan perkhidmatan komuniti.",
+      "education": "Pentadbiran wilayah.",
+      "career": "Pegawai tadbir negeri.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Temakah — Pegawai Daerah",
+          "institution": "Pentadbiran Daerah",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    },
+    {
+      "id": "do_longsabak",
+      "name": "Puan Hasnah binti Yatim",
+      "gender": "Perempuan",
+      "style": "Yang Berusaha",
+      "title": "Pegawai Daerah Long Sabak",
+      "dob": "1981-01-31",
+      "birthplace": "Long Sabak, Inderaloka",
+      "biography": "Menyelaras pembangunan penempatan utara dan program kesejahteraan rakyat.",
+      "education": "Pengurusan awam.",
+      "career": "Pegawai tadbir negeri.",
+      "honours": [],
+      "status": "provisional",
+      "postNominals": [],
+      "familyIds": [],
+      "familyRelationships": [],
+      "positions": [
+        {
+          "title": "Long Sabak — Pegawai Daerah",
+          "institution": "Pentadbiran Daerah",
+          "startDate": "2026-12-01",
+          "endDate": null,
+          "current": true
+        }
+      ],
+      "notes": "Profil awal yang dijana untuk memudahkan penyuntingan. Maklumat ini bersifat fiksyen dan boleh diubah."
+    }
+  ],
+  "references": {
+    "royal_sultan": [
+      "Ketua Negara",
+      "Hubungan keluarga: Tengku Permaisuri Nur Aisyah binti Tengku Ismail",
+      "Hubungan keluarga: Tengku Mahkota Iskandar Zainal Abidin ibni Sultan Ahmad Firdaus Shah",
+      "Hubungan keluarga: Tengku Puteri Safiyyah Mahirah binti Sultan Ahmad Firdaus Shah",
+      "Hubungan keluarga: Tengku Amir Muhaimin ibni Sultan Ahmad Firdaus Shah"
+    ],
+    "royal_permaisuri": [
+      "Hubungan keluarga: Sultan Ahmad Firdaus Shah ibni Almarhum Sultan Mahmud Shah",
+      "Hubungan keluarga: Tengku Mahkota Iskandar Zainal Abidin ibni Sultan Ahmad Firdaus Shah",
+      "Hubungan keluarga: Tengku Puteri Safiyyah Mahirah binti Sultan Ahmad Firdaus Shah",
+      "Hubungan keluarga: Tengku Amir Muhaimin ibni Sultan Ahmad Firdaus Shah"
+    ],
+    "royal_heir": [
+      "Hubungan keluarga: Sultan Ahmad Firdaus Shah ibni Almarhum Sultan Mahmud Shah",
+      "Hubungan keluarga: Tengku Permaisuri Nur Aisyah binti Tengku Ismail"
+    ],
+    "royal_puteri": [
+      "Hubungan keluarga: Sultan Ahmad Firdaus Shah ibni Almarhum Sultan Mahmud Shah",
+      "Hubungan keluarga: Tengku Permaisuri Nur Aisyah binti Tengku Ismail",
+      "Hubungan keluarga: Tengku Mahkota Iskandar Zainal Abidin ibni Sultan Ahmad Firdaus Shah"
+    ],
+    "royal_prince": [
+      "Hubungan keluarga: Sultan Ahmad Firdaus Shah ibni Almarhum Sultan Mahmud Shah",
+      "Hubungan keluarga: Tengku Permaisuri Nur Aisyah binti Tengku Ismail",
+      "Hubungan keluarga: Tengku Mahkota Iskandar Zainal Abidin ibni Sultan Ahmad Firdaus Shah"
+    ],
+    "royal_bendahara": [],
+    "court_bendahara": [],
+    "court_temenggong": [],
+    "court_laksamana": [],
+    "court_syahbandar": [],
+    "court_mufti": [],
+    "court_keeper": [],
+    "court_protocol": [],
+    "pm": [
+      "Perdana Menteri",
+      "Pencadang: Rang Undang-undang Perkhidmatan Awam 2027"
+    ],
+    "dpm": [
+      "Timbalan Perdana Menteri"
+    ],
+    "chief_secretary": [
+      "Ketua Setiausaha Negara"
+    ],
+    "m_finance": [
+      "Kementerian Kewangan — Menteri"
+    ],
+    "m_home": [
+      "Kementerian Dalam Negeri — Menteri"
+    ],
+    "m_foreign": [
+      "Kementerian Luar Negeri — Menteri"
+    ],
+    "m_defence": [
+      "Kementerian Pertahanan — Menteri"
+    ],
+    "m_education": [
+      "Kementerian Pendidikan — Menteri"
+    ],
+    "m_health": [
+      "Kementerian Kesihatan — Menteri"
+    ],
+    "m_economy": [
+      "Kementerian Ekonomi dan Perancangan — Menteri"
+    ],
+    "m_infra": [
+      "Kementerian Infrastruktur dan Pengangkutan — Menteri"
+    ],
+    "m_energy": [
+      "Kementerian Tenaga dan Alam Sekitar — Menteri"
+    ],
+    "m_culture": [
+      "Kementerian Kebudayaan, Warisan dan Pelancongan — Menteri"
+    ],
+    "m_agri": [
+      "Kementerian Pertanian dan Perikanan — Menteri"
+    ],
+    "m_religion": [
+      "Kementerian Agama dan Hal Ehwal Adat — Menteri"
+    ],
+    "m_trade": [
+      "Kementerian Perdagangan, Industri dan Digital — Menteri"
+    ],
+    "speaker_rakyat": [
+      "Yang Dipertua Dewan Rakyat"
+    ],
+    "speaker_negara": [
+      "Yang Dipertua Dewan Negara"
+    ],
+    "opposition_leader": [
+      "Ketua Pembangkang"
+    ],
+    "chief_whip": [],
+    "chief_justice": [
+      "Ketua Hakim Negara",
+      "Mahkamah Agung"
+    ],
+    "appeal_president": [
+      "Presiden Mahkamah Rayuan",
+      "Mahkamah Rayuan"
+    ],
+    "high_court_chief": [
+      "Hakim Besar Mahkamah Tinggi",
+      "Mahkamah Tinggi",
+      "Ketua Hakim Mahkamah Tinggi"
+    ],
+    "syariah_chief": [
+      "Ketua Hakim Syarie",
+      "Mahkamah Syariah"
+    ],
+    "attorney_general": [
+      "Peguam Negara"
+    ],
+    "police_chief": [
+      "Ketua Polis"
+    ],
+    "defence_chief": [
+      "Panglima Angkatan"
+    ],
+    "election_chair": [
+      "Pengerusi Suruhanjaya Pilihan Raya",
+      "Pengerusi SPR"
+    ],
+    "amb_malaysia": [
+      "Perwakilan Malaysia"
+    ],
+    "amb_singapore": [
+      "Perwakilan Singapura"
+    ],
+    "amb_brunei": [
+      "Perwakilan Brunei Darussalam"
+    ],
+    "amb_indonesia": [
+      "Perwakilan Indonesia"
+    ],
+    "amb_japan": [
+      "Perwakilan Jepun"
+    ],
+    "amb_uk": [
+      "Perwakilan United Kingdom"
+    ],
+    "do_bagan": [
+      "Bagan Suri — Pegawai Daerah"
+    ],
+    "do_rimba": [
+      "Rimbawan — Pegawai Daerah"
+    ],
+    "do_santubong": [
+      "Seri Santubong — Pegawai Daerah"
+    ],
+    "do_meranti": [
+      "Ujong Meranti — Pegawai Daerah"
+    ],
+    "do_temakah": [
+      "Temakah — Pegawai Daerah"
+    ],
+    "do_longsabak": [
+      "Long Sabak — Pegawai Daerah"
+    ]
+  }
+}

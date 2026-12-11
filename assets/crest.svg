@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 170" role="img" aria-labelledby="title desc">
+  <title id="title">Lambang Negara Inderaloka</title>
+  <desc id="desc">Lambang heraldik berwarna emas dan hijau dengan mahkota, perisai, bulan sabit, bintang dan hiasan sisi.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e8d49a"/><stop offset=".45" stop-color="#bd8b32"/><stop offset="1" stop-color="#89611d"/></linearGradient>
+    <linearGradient id="shield" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#17483e"/><stop offset="1" stop-color="#0c2d2a"/></linearGradient>
+  </defs>
+  <!-- Royal crown -->
+  <path d="M58 33 48 13l18 11 12-18 12 18 18-11-10 20-8 7H66Z" fill="url(#gold)" stroke="#805c1c" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M64 34h52l-5 8H69Z" fill="#a97824" stroke="#e9d79f" stroke-width="1"/>
+  <circle cx="48" cy="12" r="3.2" fill="#e8d49a"/><circle cx="78" cy="5" r="3.2" fill="#e8d49a"/><circle cx="108" cy="12" r="3.2" fill="#e8d49a"/>
+  <!-- Supporters, stylised heraldic foliage -->
+  <g fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 55c-14 3-19 16-14 27 4 9 12 14 14 24 2 9-3 16-11 19"/>
+    <path d="M135 55c14 3 19 16 14 27-4 9-12 14-14 24-2 9 3 16 11 19"/>
+    <path d="M37 68c-9-7-17-6-22 0 7 1 11 5 12 12M143 68c9-7 17-6 22 0-7 1-11 5-12 12"/>
+    <path d="M37 96c-9-1-15 4-17 12 7-3 12-1 15 4M143 96c9-1 15 4 17 12-7-3-12-1-15 4"/>
+    <path d="M42 117c-8 6-9 14-5 21 4-6 9-8 15-6M138 117c8 6 9 14 5 21-4-6-9-8-15-6"/>
+  </g>
+  <g fill="url(#gold)" stroke="#89611d" stroke-width=".7">
+    <path d="M27 61c-10-9-18-6-20 2 9-1 13 2 15 9 5-2 7-6 5-11Z"/>
+    <path d="M153 61c10-9 18-6 20 2-9-1-13 2-15 9-5-2-7-6-5-11Z"/>
+    <path d="M28 105c-10-5-17 0-17 8 8-4 13-2 16 5 5-4 6-9 1-13Z"/>
+    <path d="M152 105c10-5 17 0 17 8-8-4-13-2-16 5-5-4-6-9-1-13Z"/>
+  </g>
+  <!-- Central shield -->
+  <path d="M54 42h72v45c0 25-13 43-36 57-23-14-36-32-36-57Z" fill="url(#shield)" stroke="url(#gold)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 50h56v36c0 20-10 34-28 46-18-12-28-26-28-46Z" fill="none" stroke="#d8bd78" stroke-width="1.2"/>
+  <!-- Crescent and star -->
+  <path d="M85 64a18 18 0 1 0 23 22 20 20 0 1 1-23-22Z" fill="#e8d49a"/>
+  <path d="m108 57 3.7 8.3 9 .8-6.8 5.9 2 8.7-7.9-4.6-7.8 4.6 1.9-8.7-6.7-5.9 8.9-.8Z" fill="#e8d49a"/>
+  <!-- Shield base and scroll -->
+  <path d="M48 144h84l-7 11H55Z" fill="url(#gold)" stroke="#805c1c" stroke-width="1"/>
+  <path d="M42 151c6-3 12-2 18 1h60c6-3 12-4 18-1l-5 10H47Z" fill="#f3e7c6" stroke="#a97824" stroke-width="1.4"/>
+  <text x="90" y="158.5" fill="#5c441b" font-family="Georgia,serif" font-size="7" font-weight="bold" letter-spacing="1.1" text-anchor="middle">INDERALOKA</text>
+</svg>

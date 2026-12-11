@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="InderaMaya.ir — Portal rasmi Negara Inderaloka, institusi diraja, kerajaan dan simulator kenegaraan.">
+  <title>InderaMaya.ir | Negara Inderaloka</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell official-shell">
+    <header class="site-header" id="siteHeader">
+      <div class="header-main">
+        <button class="icon-btn mobile-menu" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false"><svg class="ui-icon"><use href="assets/icons.svg#menu"></use></svg></button>
+        <a class="site-brand" href="#" data-page="dashboard" aria-label="InderaMaya.ir — Laman utama">
+          <img src="assets/crest.svg" alt="Lambang Negara Inderaloka" class="crest">
+          <span class="brand-copy"><strong class="brand-name">InderaMaya.ir</strong><small class="brand-sub">NEGARA INDERALOKA</small></span>
+        </a>
+        <nav id="mainNav" class="main-nav" aria-label="Navigasi utama"></nav>
+        <div class="header-controls">
+          <div class="language-switch" aria-label="Bahasa paparan"><button class="active" type="button" data-lang="ms" aria-pressed="true">BM</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+          <button class="icon-btn theme-trigger" id="themeToggle" title="Tukar tema" aria-label="Tukar tema"><svg class="ui-icon"><use href="assets/icons.svg#sun"></use></svg></button>
+        </div>
+      </div>
+      <div class="utility-bar">
+        <div class="breadcrumbs"><span>NEGARA INDERALOKA</span><b>/</b><strong id="pageCrumb">Papan Pemuka Negara</strong></div>
+        <div class="top-actions">
+          <div class="sim-date"><span class="tiny-label">TARIKH SIMULASI</span><strong id="simDate">1 Januari 2027</strong><span class="sim-clock" id="simClock">08:00</span></div>
+          <div class="cloud-quick-status" id="cloudQuickStatus" data-state="local" role="status" aria-live="polite" title="Status autosegerakan"><span class="cloud-quick-dot"></span><span id="cloudQuickStatusLabel">Mod setempat</span></div>
+          <div class="role-box"><span class="tiny-label">IDENTITI SIMULASI</span><select id="roleSelect" aria-label="Pilih identiti simulasi"></select></div>
+          <button class="avatar-btn" id="profileButton" title="Buka daftar individu" aria-label="Daftar individu"><svg class="ui-icon"><use href="assets/icons.svg#user-round"></use></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="main-area">
+      <section class="status-ribbon" id="statusRibbon"></section>
+      <div class="page-wrap"><div id="pageContent" aria-live="polite"></div></div>
+      <footer class="footer"><span>© <span id="yearNow">2026</span> Kerajaan Inderaloka</span><span>Portal rasmi fiksyen · Autosimpan setempat · Autosegerakan awan · <span class="footer-version">IDS 4.5.2</span></span></footer>
+    </main>
+  </div>
+
+  <div class="overlay" id="modalOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><div class="eyebrow" id="modalEyebrow">PENGURUSAN</div><h2 id="modalTitle">Rekod</h2></div><button class="icon-btn" id="modalClose" aria-label="Tutup"><svg class="ui-icon"><use href="assets/icons.svg#x"></use></svg></button></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot" id="modalFoot"></div>
+    </div>
+  </div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <div id="featureModal"></div>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+  <script src="data/seed-data.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+  <script src="wiki-enrichment.js"></script>
+  <script src="features.js"></script>
+  <script src="supabase-client.js"></script>
+  <script src="cloud-sync.js"></script>
+</body>
+</html>

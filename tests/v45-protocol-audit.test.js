@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+require('../data/seed-data.js');const C=require('../core.js');const S=global.InderalokaSeed;let s=C.makeInitialState(S);
+C.addCharacter(s,'administrator',{id:'test-yb',name:'Siti Aisah binti Abdul Wahid',gender:'Perempuan',style:'Yang Berhormat',title:'Ahli Dewan'});
+assert.equal(C.displayName(s,'test-yb'),'Yang Berhormat Puan Siti Aisah binti Abdul Wahid');
+C.addCharacter(s,'administrator',{id:'test-ybgs',name:'Mohd Jamal bin Omar Ali',gender:'Lelaki',style:'Yang Berusaha',title:'Ketua Unit'});
+assert.equal(C.displayName(s,'test-ybgs'),'Yang Berusaha Tuan Mohd Jamal bin Omar Ali');
+C.addCharacter(s,'administrator',{id:'test-ybgs-award',name:'Ahmad bin Salleh',gender:'Lelaki',style:'Yang Berusaha',title:'Ketua Jabatan',honorifics:['Dato’ Seri'],postNominals:['D.M.I.']});
+assert.equal(C.displayName(s,'test-ybgs-award'),'Yang Berbahagia Dato’ Seri Ahmad bin Salleh, D.M.I.');
+C.addCharacter(s,'administrator',{id:'test-ybh-award',name:'Noraini binti Hamzah',gender:'Perempuan',style:'Yang Berhormat',honorifics:['Dato’'],postNominals:['D.S.I.']});
+assert.equal(C.displayName(s,'test-ybh-award'),'Yang Berhormat Dato’ Noraini binti Hamzah, D.S.I.');
+assert.ok(C.displayName(s,'police_chief').startsWith('Yang Dihormati Inspektor Jeneral Dato’'));
+const gazetteBefore=s.gazette.length,archivesBefore=s.archives.length;
+C.updateCharacter(s,'administrator','test-yb',{style:'Yang Berusaha'});
+assert.equal(s.gazette.length,gazetteBefore,'profile edits must never create Gazette notices');
+assert.ok(s.archives.length>archivesBefore,'profile edits must create archive audit entries');
+console.log(JSON.stringify({status:'passed',checks:9,formalStyles:'passed',policeRank:'passed',auditRouting:'archive-only'}));

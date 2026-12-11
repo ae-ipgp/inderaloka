@@ -1,27 +1,10 @@
 {
-  "name": "inderaloka-government-portal",
-  "version": "1.0.0",
+  "name": "inderaloka-digital-state-4-5-2",
+  "version": "4.5.2",
   "private": true,
+  "description": "InderaMaya.ir official portal and statecraft simulator for the fictional State of Inderaloka.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint ."
-  },
-  "dependencies": {
-    "next": "16.2.12",
-    "react": "19.2.0",
-    "react-dom": "19.2.0"
-  },
-  "devDependencies": {
-    "@types/node": "^22.15.0",
-    "@types/react": "^19.1.0",
-    "@types/react-dom": "^19.1.0",
-    "eslint": "^9.25.0",
-    "eslint-config-next": "16.2.12",
-    "typescript": "^5.8.3"
-  },
-  "engines": {
-    "node": ">=20.9.0"
+    "test": "node tests/core.test.js && node tests/ui-smoke.test.js && node tests/supabase-adapter.test.js && node tests/cloud-sync-static.test.js && node tests/cloud-sync-auto.test.js && node tests/royal-patronymic.test.js && node tests/v44-content-audit.test.js && node tests/v45-protocol-audit.test.js && node tests/service-worker-deploy.test.js",
+    "serve": "python3 -m http.server 8000"
   }
 }

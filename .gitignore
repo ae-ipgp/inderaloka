@@ -1,8 +1,9 @@
-node_modules
-.next
-out
-.env
-.env.local
-.vercel
+# Local project and credentials
+.vercel/
+node_modules/
 .DS_Store
+Thumbs.db
 *.log
+config.local.json
+.env
+.env.*

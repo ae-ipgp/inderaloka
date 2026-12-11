@@ -1,139 +1,74 @@
-# Portal Rasmi Kerajaan Inderaloka
+# Inderaloka Digital State 4.5.2
 
-Portal kerajaan rekaan yang dibina dengan **Next.js 16 App Router**, TypeScript dan CSS asli. Projek ini sengaja menggunakan sedikit dependency supaya mudah difahami, diubah oleh Jules AI, disimpan di GitHub dan dideploy ke Vercel.
+**InderaMaya.ir — Portal Rasmi Negara Inderaloka**
 
-## Ciri utama
+A fictional official-state portal and constitutional-monarchy simulator. It includes 25 modules, 208 seeded profiles, 13 ministries, a 70-article constitution draft, 60 House seats, 30 Senate seats, 30 foreign-country profiles and 30 date-triggered scenarios.
 
-- Reka bentuk responsif bertaraf portal kerajaan premium.
-- Halaman utama, struktur kerajaan, kabinet, kementerian, perkhidmatan, berita, dokumen dan halaman tersuai.
-- Carian global dengan pintasan `Ctrl/Cmd + K`.
-- Tema gelap, pilihan teks besar, navigasi papan kekunci dan gaya cetakan.
-- Banner makluman atau kecemasan.
-- SEO metadata, Open Graph, JSON-LD, sitemap, robots, RSS dan manifest PWA.
-- Content Studio di `/admin`.
-- Edit teks, identiti, warna, logo, favicon, perkhidmatan, berita, kementerian dan halaman.
-- Simpan draf dalam pelayar serta import/eksport JSON.
-- Penerbitan ke GitHub melalui API pelayan; push tersebut mencetuskan deployment Vercel baharu.
-- `AGENTS.md` untuk memberi konteks projek kepada Jules AI.
-
-## 1. Jalankan secara tempatan
-
-Keperluan: Node.js 20.9 atau lebih baharu.
+## Run locally
 
 ```bash
-npm install
-cp .env.example .env.local
-npm run dev
+python3 -m http.server 8000
 ```
 
-Buka `http://localhost:3000`.
+Open `http://localhost:8000`.
 
-Dalam mod development sahaja, kata laluan Content Studio menjadi `admin` sekiranya `ADMIN_PASSWORD` belum ditetapkan. Production tidak membenarkan kata laluan lalai.
-
-## 2. Upload ke GitHub
-
-1. Cipta repository GitHub kosong.
-2. Extract fail ZIP ini.
-3. Upload semua kandungan folder projek ke root repository, bukan folder luarnya.
-4. Commit ke branch `main`.
-
-Atau gunakan Git:
+## Tests
 
 ```bash
-git init
-git add .
-git commit -m "Initial Inderaloka portal"
-git branch -M main
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
-git push -u origin main
+npm test
 ```
 
-## 3. Deploy ke Vercel
-
-1. Dalam Vercel, pilih **Add New → Project**.
-2. Import repository GitHub tersebut.
-3. Framework akan dikesan sebagai Next.js.
-4. Tambah environment variables di bawah.
-5. Tekan **Deploy**.
-
-Vercel akan membuat deployment baharu bagi setiap push atau merge ke branch production.
-
-## 4. Environment variables
-
-Tetapkan melalui **Vercel → Project Settings → Environment Variables**:
-
-| Nama | Kegunaan |
-|---|---|
-| `NEXT_PUBLIC_SITE_URL` | URL production bagi metadata, sitemap dan RSS. |
-| `ADMIN_PASSWORD` | Kata laluan Content Studio. |
-| `ADMIN_SESSION_SECRET` | Rahsia rawak panjang untuk menandatangani cookie sesi. |
-| `GITHUB_TOKEN` | Fine-grained GitHub token dengan `Contents: Read and write`. |
-| `GITHUB_OWNER` | Nama pengguna atau organisasi pemilik repository. |
-| `GITHUB_REPO` | Nama repository. |
-| `GITHUB_BRANCH` | Lazimnya `main`. |
-
-Jana nilai `ADMIN_SESSION_SECRET` dengan:
+## Vercel deployment
 
 ```bash
-openssl rand -hex 32
+npx vercel login
+npx vercel
+npx vercel deploy --force --prod
 ```
 
-### Token GitHub yang selamat
+The project is static-host compatible. Set Supabase environment variables and run the included SQL migration if cloud synchronisation is required. See `docs/` for the complete guide.
 
-Gunakan **fine-grained personal access token**, hadkan kepada satu repository ini sahaja dan beri kebenaran minimum `Contents: Read and write`. Jangan letakkan token dalam fail atau commit Git. Token hanya digunakan dalam route pelayan dan tidak dihantar kepada browser.
+## Key capabilities
 
-## 5. Cara Content Studio menerbitkan kandungan
+- Central character registry with stable IDs and linked names, titles, awards, roles and appointments.
+- Profile updates are audit-logged in Archives/Chronology, not published as Gazette announcements.
+- Award/title reconciliation report and rules by order code.
+- Local portrait illustrations for every seeded character and SVG insignia illustrations.
+- Royal family, court and regalia visual directories.
+- 13 ministry workspaces and senior personnel.
+- Bicameral Parliament with interactive semicircular chamber seating.
+- Editable succession order and 70-article constitution draft in a book-like reader.
+- Game clock with auto-run, pause/resume, rewind and fast-forward controls; dated events/scenarios follow the simulation date.
+- Thirty categorized scenarios and a diplomacy strategy system.
+- Thirty country profiles enriched using Wikidata/Wikipedia public endpoints, with source links and retrieval dates.
+- Passport, currency, national symbols and draft anthem player/lyrics.
+- BM/EN UI switch, finalisation checklist, archives and local backups.
+- First-party Supabase-compatible cloud client; PKCE email sign-in, revision-checked saves and six-second cross-device polling.
 
-1. Pentadbir log masuk di `/admin`.
-2. Kandungan diedit dalam antaramuka.
-3. Draf disimpan dalam `localStorage` browser.
-4. Apabila **Terbit ke GitHub** ditekan, route pelayan mengemas kini `data/site-content.json` melalui GitHub Contents API.
-5. GitHub menerima commit baharu.
-6. Vercel mengesan commit dan melakukan deployment.
+## Important distinctions
 
-Muat naik logo atau favicon juga disimpan ke `public/uploads/` melalui commit GitHub. Selepas aset dimuat naik, tekan **Terbit ke GitHub** untuk menyimpan laluan aset dalam kandungan.
+This project is a local-first fiction simulator. User-supplied canon is retained; uncertain facts are labelled provisional or recorded in the canon decision register. The working territory interpretation and the draft constitution are documented for review. Country leader data comes from external public sources and must be verified. SVG profile art is illustrative, not real photographic likenesses.
 
-Sekiranya GitHub variables belum disediakan, gunakan fungsi **Eksport** di tab JSON dan gantikan `data/site-content.json` secara manual.
+The five in-app identities are simulated gameplay permissions and are not a secure multi-user constitutional authorisation model. Supabase sync requires a configured project, database migration and authenticated account. Production security, browser compatibility, privacy review and legal/constitutional sign-off are not implied by passing the included automated tests.
 
-## 6. Integrasi Jules AI
+## Documentation
 
-1. Upload projek ini ke GitHub.
-2. Buka Jules dan sambungkan akaun GitHub.
-3. Berikan Jules akses kepada repository ini.
-4. Jules akan membaca `AGENTS.md` secara automatik.
-5. Pilih repository dan branch, kemudian beri tugasan khusus.
+- `docs/HONOURS-AUDIT-REPORT.md`
+- `docs/CANON-DECISIONS.md`
+- `docs/CONSTITUTION-AND-PARLIAMENT.md`
+- `docs/WIKIPEDIA-ATTRIBUTION.md`
+- `docs/DEPLOY-VERCEL-TERMINAL.md`
+- `docs/CLOUD-SYNC-SETUP.md`
 
-Contoh prompt:
 
-```text
-Tambah halaman “Pelaburan di Inderaloka” menggunakan gaya sedia ada. Letakkan pautan dalam navigasi, tambah tiga sektor utama dan jangan tambah dependency baharu. Jalankan npm run build sebelum membuka pull request.
-```
+## Version 4.5.2 updates
+Use **Direktori → Daftar Individu Negara → Audit gaya rasmi** to inspect potential inconsistencies. Open each profile to edit its formal style; the display is derived from the master profile, gender, office style and honour record. The simulation clock now displays Malay 12-hour time beside the date. System-only changes and profile audit logs appear in Archives and Chronology, not the National Gazette.
 
-```text
-Naik taraf Content Studio supaya setiap halaman boleh mempunyai lebih daripada satu bahagian kandungan. Kekalkan keserasian dengan data sedia ada dan kemas kini AGENTS.md.
-```
+The directorate register is available under Public Administration. Each ministry can have multiple directorate records. The legacy `directorGeneralId` is retained for backwards compatibility with existing saves.
 
-## 7. Fail penting
 
-- `data/site-content.json` — semua kandungan portal.
-- `lib/types.ts` — kontrak TypeScript bagi kandungan.
-- `app/globals.css` — keseluruhan design system.
-- `components/AdminStudio.tsx` — editor kandungan.
-- `app/api/admin/publish/route.ts` — penerbitan kandungan ke GitHub.
-- `app/api/admin/upload/route.ts` — muat naik imej melalui GitHub.
-- `AGENTS.md` — panduan untuk Jules dan coding agents.
+## Cloud client compatibility note (4.5.2)
+The page no longer loads the Supabase JavaScript SDK from jsDelivr. It serves `supabase-client.js` from the Inderaloka origin. This compact adapter implements only the Supabase Auth and PostgREST operations used by this application; it is not a general-purpose replacement for the full Supabase SDK. Other devices are detected using a six-second snapshot revision poll rather than a Supabase Realtime WebSocket.
 
-## 8. Sebelum penggunaan sebenar
 
-Projek ini sesuai sebagai portal demonstrasi, prototaip atau asas production. Sebelum mengendalikan data kerajaan atau transaksi sebenar:
-
-- gunakan identity provider organisasi dan MFA, bukan kata laluan tunggal;
-- gunakan pangkalan data/CMS dengan workflow kelulusan dan audit log;
-- tambah WAF, pemantauan, backup dan ujian pemulihan;
-- lakukan audit WCAG, keselamatan dan penetration testing;
-- asingkan portal maklumat daripada sistem transaksi sensitif;
-- gantikan kandungan, domain dan maklumat rekaan.
-
-## Lesen
-
-Boleh digunakan dan diubah untuk projek Inderaloka. Aset lambang dalam projek ini ialah rekaan asal generik bagi prototaip ini.
+Production hostname configured in deployment guidance: `https://inderaloka-ds.vercel.app`.
